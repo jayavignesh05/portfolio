@@ -157,7 +157,7 @@ const SplitText = ({
     }
   );
 
-  const Tag = tag as keyof JSX.IntrinsicElements;
+  const Tag = (tag || 'p') as any;
 
   return (
     <Tag ref={ref} className={cn("split-parent", className)}>

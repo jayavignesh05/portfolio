@@ -27,6 +27,7 @@ export default {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
         headline: ['Inter', 'sans-serif'],
+        anton: ['Anton', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',

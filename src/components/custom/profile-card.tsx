@@ -41,7 +41,15 @@ export function ProfileCard() {
                 <span className="text-sm text-muted-foreground">Available for work</span>
             </div>
             <h2 className="text-3xl font-bold mb-1">Jayavignesh</h2>
-            <p className="text-muted-foreground mb-6">Frontend Developer and UI/UX Designer</p>
+            <p className="text-white/90 font-medium mb-3">Designer &amp; Developer</p>
+            <div className="flex flex-wrap justify-center gap-2 mb-6">
+                <span className="text-[11px] font-mono uppercase px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-white/80">
+                    🎨 Design (UI/UX)
+                </span>
+                <span className="text-[11px] font-mono uppercase px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-white/80">
+                    💻 Dev (Web &amp; Apps)
+                </span>
+            </div>
             
             <div className="flex justify-center gap-4 mb-6">
                  {socialLinks.map((link, index) => (
@@ -52,7 +60,7 @@ export function ProfileCard() {
             </div>
 
             <Button asChild className="w-full font-bold text-base rounded-full" size="lg">
-                <Link href="#contact">
+                <Link href="/contact">
                     Contact Me
                     <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>

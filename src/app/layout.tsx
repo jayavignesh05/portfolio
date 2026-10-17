@@ -7,6 +7,8 @@ import { Header } from "@/components/custom/header";
 import { Footer } from "@/components/custom/footer";
 import { cn } from '@/lib/utils';
 
+import { PageTransition } from "@/components/custom/page-transition";
+
 // Font-a inga configure panrom
 const inter = Inter({
   subsets: ['latin'],
@@ -14,8 +16,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'JV-portfolio',
-  description: 'Personal portfolio for a Frontend Developer & UI/UX Designer.',
+  title: 'Jayavignesh | Designer & Developer',
+  description: 'Portfolio of Jayavignesh — Designer & Developer specializing in UI/UX Design, Full-Stack Web Development, and Flutter Android Apps.',
 };
 
 export const viewport: Viewport = {
@@ -35,7 +37,9 @@ export default function RootLayout({
       {/* <head> tag ippo thevai illa */}
       <body className={cn("font-body antialiased", "content-blur")} suppressHydrationWarning>
         <Header />
-        <main className="relative w-full max-w-[100vw] [overflow-x:clip]">{children}</main>
+        <PageTransition>
+          <main className="relative w-full max-w-[100vw] [overflow-x:clip]">{children}</main>
+        </PageTransition>
         <Footer />
         <Toaster />
       </body>

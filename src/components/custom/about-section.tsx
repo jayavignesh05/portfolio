@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ProfileCard } from "./profile-card";
 import { Badge } from "../ui/badge";
@@ -9,8 +10,9 @@ import { Separator } from "../ui/separator";
 import { AnimatedStat } from "./animated-stat";
 
 const skills = [
-    "React JS", "UI Design", "UX Design", "Figma",
-    "Interaction Design", "Webflow"
+    "UI/UX Design", "Figma", "Full-Stack Web", "React & Next.js",
+    "Flutter", "Android Studio", "Dart", "Tailwind CSS",
+    "REST APIs", "Mobile App Dev"
 ];
 
 const stats = [
@@ -70,7 +72,7 @@ export function AboutSection() {
                     <div>
                         <h2 className="text-3xl font-bold mb-4">About Me</h2>
                         <p className="text-lg text-muted-foreground leading-relaxed">
-                          I'm Jayavignesh, a multi-disciplinary designer and developer dedicated to crafting seamless digital experiences. As a UI/UX Designer, Graphic Designer, and Frontend Developer, I excel at bridging the gap between creative vision and technical execution.  With expertise in design tools like Figma and Canva, I craft engaging user interfaces. I then bring these concepts to life using a modern front-end stack, including HTML, CSS, JavaScript, and React.js. My ultimate goal is to build products that are not only aesthetically pleasing but are also intuitive, functional, and deliver a genuinely enjoyable user experience.
+                          I&apos;m Jayavignesh, a designer &amp; developer crafting seamless digital products. I specialize in intuitive UI/UX design in Figma, scalable full-stack websites with React &amp; Next.js, and smooth Android mobile apps with Flutter.
                         </p>
                     </div>
                     <Separator className="border-dashed" />
@@ -88,6 +90,14 @@ export function AboutSection() {
                                 <AnimatedStat stat={stat} />
                             </div>
                         ))}
+                    </div>
+                    <div className="pt-2 text-right">
+                        <Link
+                            href="/about"
+                            className="inline-flex items-center gap-2 text-primary font-mono text-sm font-bold uppercase tracking-wider hover:underline"
+                        >
+                            Read Full Story & Capabilities ↗
+                        </Link>
                     </div>
                 </div>
             </div>

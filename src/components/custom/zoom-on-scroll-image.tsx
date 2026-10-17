@@ -17,7 +17,7 @@ export function ZoomOnScrollImage({ src, alt }: { src: string; alt: string }) {
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [1.5, 1, 1]);
 
   return (
-    <div ref={containerRef} className="relative w-full h-[800px] overflow-hidden bg-black">
+    <div ref={containerRef} className="relative w-full h-[1000px] overflow-hidden bg-black">
       
       {/* 1. Background Image with Animation */}
       <motion.div
